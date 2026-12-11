@@ -1,8 +1,8 @@
 {
-  "version": "1.7.17",
-  "url": "https://popovdima08122011-coder.github.io/AurafX-website-relise/downloads/AuraFX-Launcher-1.7.17-Setup.exe",
-  "sha256": "bbfed48b684c5046bd11e2d457cf9a51b12c2361a2d7b4af25f32a2919af30e1",
-  "size": 2590083,
-  "sig": "e576d06549ba74de1fafb39c4496ba791facf0d1ba009d0c2b734f8463a77b61d7920266cd868163969668fa1d907b77016072f0d25c58d91d4a7399d5094506",
-  "notes": ""
+  "version": "1.7.18",
+  "url": "https://popovdima08122011-coder.github.io/AurafX-website-relise/downloads/AuraFX-Launcher-1.7.18-Setup.exe",
+  "sha256": "8cbae3f45702a1e85278d8960b18042d49eec5823392d6995185175611b62217",
+  "size": 2597809,
+  "sig": "de5536b9b4b43bdd851591f8e690c06342302fdf5928194e5aa569000462bf2cc423a831d61cdd40bf32522aa7bd0db74a0fe94ecac2950ca740c07383bbd70c",
+  "notes": "Защита: скрыты служебные строки"
 }
