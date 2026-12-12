@@ -1,8 +1,8 @@
 {
-  "version": "1.7.18",
-  "url": "https://popovdima08122011-coder.github.io/AurafX-website-relise/downloads/AuraFX-Launcher-1.7.18-Setup.exe",
-  "sha256": "8cbae3f45702a1e85278d8960b18042d49eec5823392d6995185175611b62217",
-  "size": 2597809,
-  "sig": "de5536b9b4b43bdd851591f8e690c06342302fdf5928194e5aa569000462bf2cc423a831d61cdd40bf32522aa7bd0db74a0fe94ecac2950ca740c07383bbd70c",
-  "notes": "Защита: скрыты служебные строки"
+  "version": "1.7.19",
+  "url": "https://popovdima08122011-coder.github.io/AurafX-website-relise/downloads/AuraFX-Launcher-1.7.19-Setup.exe",
+  "sha256": "33dbabeee8840bc97cabfdeb6659e49128d7ffa4721632813f9741ec0258f60c",
+  "size": 2611253,
+  "sig": "ef3681dbfb0074d17c74413a53aa620cc8f91e57f426a0e9c96ff19d7225cada94a00f25d78c73450b3eff2fda2b7d1de9e859a5ac85d4e415bb83cb0dc4630b",
+  "notes": "Свои моды больше не удаляются, вход по ключу без Google, подробные ошибки связи"
 }
