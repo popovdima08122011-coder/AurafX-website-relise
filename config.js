@@ -1,5 +1,5 @@
 // Public website config for the simple AuraFX download page (no accounts, no sign-in).
 window.AURAFX_SITE_CONFIG = Object.freeze({
-  installerUrl: "downloads/AuraFX-Launcher-1.7.19-Setup.exe",
-  version: "1.7.19"
+  installerUrl: "downloads/AuraFX-Launcher-1.7.20-Setup.exe",
+  version: "1.7.20"
 });
