@@ -1,8 +1,8 @@
 {
-  "version": "1.7.20",
-  "url": "https://popovdima08122011-coder.github.io/AurafX-website-relise/downloads/AuraFX-Launcher-1.7.20-Setup.exe",
-  "sha256": "87baa0d6c008bec005801e011740034d0e18978174493f91f7a3569a683f11b8",
-  "size": 2623462,
-  "sig": "91a21778104dc96e4ca851292dcce475e7c0e46a0b09d1f80b441ad72407783743736b2e3dcf6c09ec73e49a5cd1e102fc1a1e43f44e12d1d21f785fb2b4a309",
-  "notes": "Подробный отчёт об ошибках входа, кнопка «Скопировать ошибку», вход после смены сетевой карты"
+  "version": "1.7.21",
+  "url": "https://popovdima08122011-coder.github.io/AurafX-website-relise/downloads/AuraFX-Launcher-1.7.21-Setup.exe",
+  "sha256": "1e183e88216440da3adb50ad147115a6d3c2dfead83b6d5e464e15e4c037c225",
+  "size": 2622202,
+  "sig": "0b509944af6613941e7d8d00e288ab4276433083fcf470a0e82cdd98325dc4ba2d935db3d47320589ecaefc73c1df096f3b1fd3daa9f523140ecf8459c85550d",
+  "notes": "Обновление AuraFX: меню на Right Shift работает везде, в том числе в главном меню"
 }
